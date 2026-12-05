@@ -2,6 +2,12 @@
 
 Version / 版: `v0.1.0` (2026-07-23) - https://github.com/aon-co-jp/RS-Guard/releases/tag/v0.1.0
 
+## Windows
+
+| File | Size | SHA-256 |
+|---|---|---|
+| [rs-guard-windows-x86_64-setup.exe](https://github.com/aon-co-jp/RS-Guard/releases/download/v0.1.0/rs-guard-windows-x86_64-setup.exe) | 4 MB | 39ffc7224da622c529405809a8f9e23ea2a50b9b59bfc1648fecb75f737b169f |
+
 ## Linux
 
 | File | Size | SHA-256 |
