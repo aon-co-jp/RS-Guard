@@ -320,3 +320,7 @@ Android版インストーラー、ブラウザからスキャンを実行する�
 ## 2026-12-09 依存更新 / Dependency update
 **日本語**: url 2.5.9(RUSTSEC-2026-0592)、walkdir 3.1.0 へ更新。試験39件成功。本番の入れ替えは未実施。
 **English**: Updated url to 2.5.9 (RUSTSEC-2026-0592) and walkdir to 3.1.0. 39 tests pass. No production swap yet.
+
+## 2026-12-10 walkdir を RStd の rstd-walk に置き換え / walkdir replaced by RStd rstd-walk
+- 日本語: 自前の依存ゼロの走査部品 `rstd-walk`(aon-co-jp/RStd)に置き換えました。コードの変更はなく、試験39件成功。walkdir 2.5 は Android 向けの jni(rustls-platform-verifier 経由)のビルド時依存として lock に残ります。
+- English: Replaced with the in-house dependency-free walker `rstd-walk` (aon-co-jp/RStd); no code changes, 39 tests pass. walkdir 2.5 stays in the lock only as a build dependency of jni for Android (via rustls-platform-verifier).
