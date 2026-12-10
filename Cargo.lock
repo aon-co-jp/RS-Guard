@@ -742,8 +742,8 @@ dependencies = [
  "log",
  "simd_cesu8",
  "thiserror",
- "walkdir 2.5.0",
- "windows-link 0.2.1",
+ "walkdir",
+ "windows-link",
 ]
 
 [[package]]
@@ -926,7 +926,7 @@ dependencies = [
  "libc",
  "redox_syscall",
  "smallvec",
- "windows-link 0.2.1",
+ "windows-link",
 ]
 
 [[package]]
@@ -1223,14 +1223,19 @@ dependencies = [
  "poem",
  "regex",
  "reqwest",
+ "rstd-walk",
  "serde",
  "serde_json",
  "tempfile",
  "tokio",
  "tracing",
  "tracing-subscriber",
- "walkdir 3.1.0",
 ]
+
+[[package]]
+name = "rstd-walk"
+version = "0.1.0"
+source = "git+https://github.com/aon-co-jp/RStd#b37b9dd58b1d0311b8e56b6967727373bff2587e"
 
 [[package]]
 name = "rustc-hash"
@@ -1920,18 +1925,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "walkdir"
-version = "3.1.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "6897e18abc193f58aec41069822e567ed64bd0a906f9fcf8165cc6e64c0f4ed7"
-dependencies = [
- "cc",
- "libc",
- "same-file",
- "windows-sys 0.101.0",
-]
-
-[[package]]
 name = "want"
 version = "0.3.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -2052,12 +2045,6 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "f0805222e57f7521d6a62e36fa9163bc891acd422f971defe97d64e70d0a4fe5"
 
 [[package]]
-name = "windows-link"
-version = "0.101.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "f4e57b2aae53a240c62b65069a63eaf8d5fa747f5d0d8e670c5210a98847bce4"
-
-[[package]]
 name = "windows-sys"
 version = "0.52.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -2072,16 +2059,7 @@ version = "0.61.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "ae137229bcbd6cdf0f7b80a31df61766145077ddf49416a728b02cb3921ff3fc"
 dependencies = [
- "windows-link 0.2.1",
-]
-
-[[package]]
-name = "windows-sys"
-version = "0.101.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "eed2df9f5f458664c87437f6758f0d93085b06433bf66b2b84c23c19f3d2012c"
-dependencies = [
- "windows-link 0.101.0",
+ "windows-link",
 ]
 
 [[package]]
