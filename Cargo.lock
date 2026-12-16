@@ -1221,8 +1221,8 @@ version = "0.1.0"
 dependencies = [
  "clap",
  "poem",
- "regex",
  "reqwest",
+ "rstd-regex",
  "rstd-walk",
  "serde",
  "serde_json",
@@ -1233,9 +1233,14 @@ dependencies = [
 ]
 
 [[package]]
+name = "rstd-regex"
+version = "0.1.0"
+source = "git+https://github.com/aon-co-jp/RStd#953692d92b3770dc809be72d416ad90fdcdc2d2c"
+
+[[package]]
 name = "rstd-walk"
 version = "0.1.0"
-source = "git+https://github.com/aon-co-jp/RStd#b37b9dd58b1d0311b8e56b6967727373bff2587e"
+source = "git+https://github.com/aon-co-jp/RStd#953692d92b3770dc809be72d416ad90fdcdc2d2c"
 
 [[package]]
 name = "rustc-hash"
