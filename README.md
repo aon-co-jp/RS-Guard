@@ -322,3 +322,11 @@ Android版インストーラー、ブラウザからスキャンを実行する�
 ## 2026-12-10 walkdir を RStd の rstd-walk に置き換え / walkdir replaced by RStd rstd-walk
 - 日本語: 自前の依存ゼロの走査部品 `rstd-walk`(aon-co-jp/RStd)に置き換えました。コードの変更はなく、試験39件成功。walkdir 2.5 は Android 向けの jni(rustls-platform-verifier 経由)のビルド時依存として lock に残ります。
 - English: Replaced with the in-house dependency-free walker `rstd-walk` (aon-co-jp/RStd); no code changes, 39 tests pass. walkdir 2.5 stays in the lock only as a build dependency of jni for Android (via rustls-platform-verifier).
+
+## Compatibility check / 互換性の確認
+
+Replay allow and deny samples after moving to `rstd-regex`. Compare the matched rule and final decision.
+
+`rstd-regex` への移行後に許可例と拒否例を再実行し、一致した規則と最終判定を比較します。
+
+[PORTING.md](PORTING.md) · [POLICY.md](POLICY.md) · [AGENTS.md](AGENTS.md)
